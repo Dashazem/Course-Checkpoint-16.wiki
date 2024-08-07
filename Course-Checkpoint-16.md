@@ -1,4 +1,4 @@
-## ¿Por qué usamos Route Guards? responde que es, para que sirve, cuando las utilizaremos, riesgos de usarla y no usarla
+## 1. ¿Por qué usamos Route Guards? responde que es, para que sirve, cuando las utilizaremos, riesgos de usarla y no usarla
 
 **Route Guards** – son una técnica que permite proteger ciertas rutas en una aplicación web o restringir el acceso a determinadas vistas basadas en condiciones específicas, como puede ser la autenticación del usuario o sus permisos. Esto **sirve para** asegurarse que solo las personas adecuadas puedan acceder a contenido específico.
 
@@ -105,7 +105,7 @@ Este código establece una configuración básica de rutas en una aplicación Re
      - Finalmente, si el `loginStatus` es `"LOGGED_IN"`, se invocan las páginas privadas (en este caso, la `PrivatePage`).
 
 
-## ¿Qué es una solicitud POST? responde que es, para que sirve, cuando las utilizaremos, riesgos de usarla y no usarla
+## 2. ¿Qué es una solicitud POST? responde que es, para que sirve, cuando las utilizaremos, riesgos de usarla y no usarla
 
 Una **solicitud POST** es una petición que se utiliza para enviar datos a un servidor, donde esos datos pueden ser almacenados o utilizados de alguna manera.
 
@@ -234,7 +234,7 @@ export default class Login extends Component {
 
 4. El método `render` representa la interfaz gráfica. Muestra un encabezado, mensaje de error si ocurre y un formulario con dos campos de entrada (para el correo y la contraseña) y un botón de envío. Cada campo de entrada está vinculado a los estados correspondientes y se actualiza utilizando el método `handleChange`.
 
-## ¿Cuáles son algunas cosas que puede hacer para prepararse para las entrevistas de trabajo?
+## 3. ¿Cuáles son algunas cosas que puede hacer para prepararse para las entrevistas de trabajo?
 
 
 Prepararse para una entrevista de trabajo como desarrollador se puede dividir en tres partes: preparación técnica, preparación de proyectos y preparación para preguntas de entrevista.
